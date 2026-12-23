@@ -39,7 +39,7 @@ test('thread-stream sync true should log synchronously', async () => {
       loopCounter++
       const data = getOutputLogLines()
       flushData = data
-      if (data) {
+      if (data && data.length === 6) {
         interrupt = true
         break
       }
